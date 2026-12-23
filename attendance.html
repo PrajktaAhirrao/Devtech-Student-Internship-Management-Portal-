@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Attendance Management – Student and Internship Management Portal">
+    <title>Attendance Management | Student &amp; Internship Management Portal</title>
+    <link rel="icon" href="images/portal.png" type="image/png">
+</head>
+<body>
+    <header>
+        <p>DevTech IT Solution | Student &amp; Internship Management Portal</p>
+        <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="internship.html">Internship Programs</a>
+        <a href="registration.html">Student Registration</a>
+        <a href="student-dashboard.html">Student Dashboard</a>
+        <a href="attendance.html">Attendance Management</a>
+        <a href="gallery.html">Internship Gallery</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="html-reference.html">HTML Tags Documentation</a>
+        </nav>
+    </header>
+    <hr>
+    <main id="main">
+        <h1>Attendance Management</h1>
+        <p>Sample attendance records for two students, covering five sessions.</p>
+        <table>
+            <caption>Attendance by student, domain and date</caption>
+            <colgroup><col><col><col span="5"><col></colgroup>
+            <thead>
+                <tr><th scope="col">Student</th><th scope="col">Domain</th><th scope="col"><time datetime="2026-12-01">1 Dec</time></th><th scope="col"><time datetime="2026-12-02">2 Dec</time></th><th scope="col"><time datetime="2026-12-03">3 Dec</time></th><th scope="col"><time datetime="2026-12-04">4 Dec</time></th><th scope="col"><time datetime="2026-12-05">5 Dec</time></th><th scope="col">Attendance %</th></tr>
+            </thead>
+            <tbody>
+                <tr><th scope="row">Sample Student</th><td>Full Stack Development</td><td>Present</td><td>Present</td><td>Absent</td><td>Present</td><td>Present</td><td>80%</td></tr>
+                <tr><th scope="row">Example Student</th><td>Web Development</td><td>Present</td><td>Present</td><td>Present</td><td>Present</td><td>Present</td><td>100%</td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row" colspan="7">Overall attendance (9/10)</th><td>90%</td></tr></tfoot>
+        </table>
+        <section>
+            <h2>Attendance Calculation</h2>
+            <p>Let <var>p</var> represent present sessions and <var>t</var> total sessions.</p>
+            <math display="block"><mrow><mfrac><mi>p</mi><mi>t</mi></mfrac><mo>×</mo><mn>100</mn><mo>=</mo><mtext>Attendance percentage</mtext></mrow></math>
+            <p>For student 1, p<sub>1</sub> = 4 and t<sub>1</sub> = 5. A percentage uses a scale of 10<sup>2</sup>.</p>
+            <p>Example: 4/5 × 100 = 80%. The total percentage is based on all recorded sessions.</p>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p><small>HTML5 practical assignment – illustrative student and internship data.</small></p>
+        <address>DevTech IT Solution: <a href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a></address>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Student Dashboard – Student and Internship Management Portal">
+    <title>Student Dashboard | Student &amp; Internship Management Portal</title>
+    <link rel="icon" href="images/portal.png" type="image/png">
+</head>
+<body>
+    <header>
+        <p>DevTech IT Solution | Student &amp; Internship Management Portal</p>
+        <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="internship.html">Internship Programs</a>
+        <a href="registration.html">Student Registration</a>
+        <a href="student-dashboard.html">Student Dashboard</a>
+        <a href="attendance.html">Attendance Management</a>
+        <a href="gallery.html">Internship Gallery</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="html-reference.html">HTML Tags Documentation</a>
+        </nav>
+    </header>
+    <hr>
+    <main id="main">
+        <h1>Student Dashboard</h1>
+        <p>Sample record; this page does not use or store submitted information.</p>
+        <section>
+            <h2>Student Details</h2>
+            <dl>
+                <dt>Name</dt><dd><bdi>Sample Student</bdi></dd>
+                <dt>Student ID</dt><dd><data value="ST001">ST001</data></dd>
+                <dt>Internship domain</dt><dd>Full Stack Development</dd>
+                <dt>Start date</dt><dd><time datetime="2026-12-01">1 December 2026</time></dd>
+            </dl>
+        </section>
+        <section>
+            <h2>Assigned Tasks</h2>
+            <table>
+                <caption>Assignment and submission status</caption>
+                <thead><tr><th scope="col">Task</th><th scope="col">Status</th><th scope="col">Submission</th></tr></thead>
+                <tbody>
+                    <tr><td>Document structure</td><td>Completed</td><td>Submitted</td></tr>
+                    <tr><td>Forms and lists</td><td>Completed</td><td>Submitted</td></tr>
+                    <tr><td>Multimedia</td><td>In progress</td><td>Pending</td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Progress and Attendance</h2>
+            <p><label for="task-progress">Task progress:</label> <progress id="task-progress" value="2" max="3">2 of 3</progress> 2 of 3 tasks</p>
+            <p><label for="attendance-meter">Attendance:</label> <meter id="attendance-meter" min="0" max="100" value="80" low="60" high="75" optimum="100">80%</meter> 80%</p>
+            <p>Completed tasks: <output id="completed">2</output> of 3 (sample result).</p>
+            <p><a href="attendance.html">View attendance records</a></p>
+        </section>
+        <section>
+            <h2>Submission Note</h2>
+            <p class="student-note" style="" title="Temporary editable note" contenteditable="true" spellcheck="true" tabindex="0">Edit this practice note before submission. Changes are not saved.</p>
+            <div>
+                <template shadowrootmode="open">
+                    <p part="status"><slot name="submission">No submission status</slot></p>
+                </template>
+                <span slot="submission">Latest sample status: Pending multimedia submission.</span>
+            </div>
+            <p hidden>Hidden demonstration note.</p>
+            <div inert><p>Inactive archived submission (example): <a href="internship.html">Previous program</a>.</p></div>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p><small>HTML5 practical assignment – illustrative student and internship data.</small></p>
+        <address>DevTech IT Solution: <a href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a></address>
+    </footer>
+</body>
+</html>

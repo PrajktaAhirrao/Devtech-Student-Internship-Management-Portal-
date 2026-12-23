@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="HTML Tags Documentation – Student and Internship Management Portal">
+    <title>HTML Tags Documentation | Student &amp; Internship Management Portal</title>
+    <link rel="icon" href="images/portal.png" type="image/png">
+</head>
+<body>
+    <header>
+        <p>DevTech IT Solution | Student &amp; Internship Management Portal</p>
+        <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="internship.html">Internship Programs</a>
+        <a href="registration.html">Student Registration</a>
+        <a href="student-dashboard.html">Student Dashboard</a>
+        <a href="attendance.html">Attendance Management</a>
+        <a href="gallery.html">Internship Gallery</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="html-reference.html">HTML Tags Documentation</a>
+        </nav>
+    </header>
+    <hr>
+    <main id="main">
+        <h1>HTML Tags Documentation</h1>
+        <p>Every mandatory tag is documented below with its purpose, application and an example of its use in this project.</p>
+        <section>
+            <h2>Text and Code Demonstrations</h2>
+            <p>Example markup: <code>&lt;h1&gt;Student Portal&lt;/h1&gt;</code>.</p>
+            <pre>&lt;p&gt;Internship information&lt;/p&gt;</pre>
+            <p>Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save your HTML file. A sample result is <samp>File saved.</samp></p>
+            <p>Spelling annotation: <u>intership</u> (correct spelling: internship).</p>
+            <p>Long word break demonstration: Student<wbr>Internship<wbr>Management<wbr>Portal.</p>
+            <p>Direction override example: <bdo dir="rtl">HTML</bdo>.</p>
+            <p>Ruby annotation example: <ruby lang="ja">学<rp>(</rp><rt>がく</rt><rp>)</rp></ruby> (learning).</p>
+        </section>
+        <section>
+            <h2>A. Document Structure</h2>
+            <table>
+                <caption>A. Document Structure reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;!DOCTYPE html&gt;</code></th><td>Declares the HTML5 document type</td><td>Declares each page as an HTML5 document</td><td><code>&lt;!DOCTYPE html&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;html&gt;</code></th><td>Root of the HTML document</td><td>Sets the root and language of every page</td><td><code>&lt;html lang=&quot;en&quot;&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;head&gt;</code></th><td>Contains document metadata</td><td>Holds title and metadata on every page</td><td><code>&lt;head&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;title&gt;</code></th><td>Defines the browser tab title</td><td>Names the page in the browser tab</td><td><code>&lt;title&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;meta&gt;</code></th><td>Specifies document metadata</td><td>Sets character encoding and viewport</td><td><code>&lt;meta charset=&quot;UTF-8&quot;&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;link&gt;</code></th><td>Links an external resource</td><td>Loads the local portal favicon</td><td><code>&lt;link rel=&quot;icon&quot; href=&quot;images/portal.png&quot; type=&quot;image/png&quot;&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;base&gt;</code></th><td>Sets the base URL for relative links</td><td>Resolves homepage relative URLs</td><td><code>&lt;base href=&quot;./&quot;&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;body&gt;</code></th><td>Contains page content</td><td>Contains visible page structures</td><td><code>&lt;body&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;style&gt;</code></th><td>Contains internal style rules; deliberately empty because CSS is prohibited</td><td>Empty tag on the homepage to satisfy the list without adding CSS</td><td><code>&lt;style&gt;&lt;/style&gt;</code> – <a href="index.html">Home</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>B. Semantic HTML</h2>
+            <table>
+                <caption>B. Semantic HTML reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;header&gt;</code></th><td>Introductory content</td><td>Displays the portal name and navigation</td><td><code>&lt;header&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;nav&gt;</code></th><td>Navigation links</td><td>Connects all ten pages</td><td><code>&lt;nav aria-label=&quot;Main navigation&quot;&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;main&gt;</code></th><td>Primary page content</td><td>Contains each page’s primary content</td><td><code>&lt;main id=&quot;main&quot;&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;section&gt;</code></th><td>Thematic grouping of content</td><td>Groups internship training information</td><td><code>&lt;section&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;article&gt;</code></th><td>Self-contained content</td><td>Provides the homepage assignment announcement</td><td><code>&lt;article&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;aside&gt;</code></th><td>Related supplementary content</td><td>Contains important homepage links</td><td><code>&lt;aside&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;footer&gt;</code></th><td>Footer information</td><td>Displays assignment and contact information</td><td><code>&lt;footer&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;address&gt;</code></th><td>Contact information</td><td>Provides training department contact details</td><td><code>&lt;address&gt;</code> – <a href="contact.html">Contact Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;hgroup&gt;</code></th><td>Groups a heading with related secondary text</td><td>Groups the homepage title and departmental subtitle</td><td><code>&lt;hgroup&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;search&gt;</code></th><td>Contains search or filtering controls</td><td>Groups the domain search/suggestion control</td><td><code>&lt;search&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>C. Heading and Text Formatting</h2>
+            <table>
+                <caption>C. Heading and Text Formatting reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;h1&gt;</code></th><td>Top-level heading</td><td>Displays the portal heading</td><td><code>&lt;h1&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;h2&gt;</code></th><td>Second-level heading</td><td>Introduces program domains</td><td><code>&lt;h2&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;h3&gt;</code></th><td>Third-level heading</td><td>Introduces Full Stack Development syllabus</td><td><code>&lt;h3&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;h4&gt;</code></th><td>Fourth-level heading</td><td>Labels the Web Fundamentals module</td><td><code>&lt;h4&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;h5&gt;</code></th><td>Fifth-level heading</td><td>Labels the HTML5 unit</td><td><code>&lt;h5&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;h6&gt;</code></th><td>Sixth-level heading</td><td>Labels the document structure practical</td><td><code>&lt;h6&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;p&gt;</code></th><td>Paragraph</td><td>Displays ordinary page information</td><td><code>&lt;p&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;br&gt;</code></th><td>Line break</td><td>Separates lines of contact or organization information</td><td><code>&lt;br&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;hr&gt;</code></th><td>Thematic break</td><td>Separates header, main content and footer</td><td><code>&lt;hr&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;b&gt;</code></th><td>Draws attention without extra importance</td><td>Draws attention to the company name</td><td><code>&lt;b&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;strong&gt;</code></th><td>Indicates strong importance</td><td>Emphasizes the assignment notice</td><td><code>&lt;strong&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;i&gt;</code></th><td>Alternative voice or technical term</td><td>Marks the department phrase in alternate voice</td><td><code>&lt;i&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;em&gt;</code></th><td>Stress emphasis</td><td>Emphasizes correct tag usage</td><td><code>&lt;em&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;mark&gt;</code></th><td>Highlights relevant text</td><td>Highlights assignment marks</td><td><code>&lt;mark&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;small&gt;</code></th><td>Side comments or fine print</td><td>Displays footer disclaimer</td><td><code>&lt;small&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;del&gt;</code></th><td>Marks removed text</td><td>Marks an outdated technology instruction</td><td><code>&lt;del&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;ins&gt;</code></th><td>Marks inserted text</td><td>Shows the corrected HTML-only instruction</td><td><code>&lt;ins&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;sub&gt;</code></th><td>Subscript</td><td>Indexes the first student’s attendance values</td><td><code>&lt;sub&gt;</code> – <a href="attendance.html">Attendance Management</a></td></tr>
+                    <tr><th scope="row"><code>&lt;sup&gt;</code></th><td>Superscript</td><td>Displays the exponent in the percentage scale</td><td><code>&lt;sup&gt;</code> – <a href="attendance.html">Attendance Management</a></td></tr>
+                    <tr><th scope="row"><code>&lt;u&gt;</code></th><td>Non-textual annotation such as spelling</td><td>Annotates a spelling error</td><td><code>&lt;u&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                    <tr><th scope="row"><code>&lt;s&gt;</code></th><td>Marks text no longer accurate</td><td>Marks a previous sample deadline as no longer current</td><td><code>&lt;s&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;span&gt;</code></th><td>Generic inline container</td><td>Wraps the company name for a translate attribute</td><td><code>&lt;span translate=&quot;no&quot;&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;div&gt;</code></th><td>Generic block container</td><td>Hosts the declarative shadow DOM submission status</td><td><code>&lt;div&gt;</code> – <a href="student-dashboard.html">Student Dashboard</a></td></tr>
+                    <tr><th scope="row"><code>&lt;wbr&gt;</code></th><td>Optional word-break opportunity</td><td>Allows breaking the long portal example word</td><td><code>&lt;wbr&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>D. Quotation and Computer Code</h2>
+            <table>
+                <caption>D. Quotation and Computer Code reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;blockquote&gt;</code></th><td>Extended quotation</td><td>Quotes the company motto</td><td><code>&lt;blockquote cite=&quot;https://www.devtechitsolution.in&quot;&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;q&gt;</code></th><td>Inline quotation</td><td>Quotes the assignment instruction inline</td><td><code>&lt;q&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;cite&gt;</code></th><td>Title of a cited work</td><td>Identifies the assignment document title</td><td><code>&lt;cite&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;abbr&gt;</code></th><td>Abbreviation with expansion</td><td>Expands HTML on hover</td><td><code>&lt;abbr title=&quot;HyperText Markup Language&quot;&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;dfn&gt;</code></th><td>Defines a term</td><td>Introduces the term internship</td><td><code>&lt;dfn&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;code&gt;</code></th><td>Computer code fragment</td><td>Shows an HTML code fragment</td><td><code>&lt;code&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                    <tr><th scope="row"><code>&lt;pre&gt;</code></th><td>Preformatted text</td><td>Preserves a markup example</td><td><code>&lt;pre&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                    <tr><th scope="row"><code>&lt;kbd&gt;</code></th><td>User input such as keyboard keys</td><td>Displays the save keyboard shortcut</td><td><code>&lt;kbd&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                    <tr><th scope="row"><code>&lt;samp&gt;</code></th><td>Sample computer output</td><td>Displays a sample save message</td><td><code>&lt;samp&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                    <tr><th scope="row"><code>&lt;var&gt;</code></th><td>Mathematical or programming variable</td><td>Names attendance calculation variables</td><td><code>&lt;var&gt;</code> – <a href="attendance.html">Attendance Management</a></td></tr>
+                    <tr><th scope="row"><code>&lt;bdi&gt;</code></th><td>Isolates bidirectional text</td><td>Isolates a student name</td><td><code>&lt;bdi&gt;</code> – <a href="student-dashboard.html">Student Dashboard</a></td></tr>
+                    <tr><th scope="row"><code>&lt;bdo&gt;</code></th><td>Overrides text direction</td><td>Demonstrates right-to-left display</td><td><code>&lt;bdo dir=&quot;rtl&quot;&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                    <tr><th scope="row"><code>&lt;ruby&gt;</code></th><td>Ruby pronunciation annotation</td><td>Annotates a Japanese learning term</td><td><code>&lt;ruby lang=&quot;ja&quot;&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                    <tr><th scope="row"><code>&lt;rt&gt;</code></th><td>Ruby annotation text</td><td>Provides its pronunciation</td><td><code>&lt;rt&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                    <tr><th scope="row"><code>&lt;rp&gt;</code></th><td>Fallback parentheses for ruby</td><td>Provides fallback annotation parentheses</td><td><code>&lt;rp&gt;</code> – <a href="html-reference.html">HTML Tags Documentation</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>E. List Tags</h2>
+            <table>
+                <caption>E. List Tags reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;ul&gt;</code></th><td>Unordered list</td><td>Lists sample domains</td><td><code>&lt;ul&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;ol&gt;</code></th><td>Ordered list</td><td>Lists internship guidelines in order</td><td><code>&lt;ol&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;li&gt;</code></th><td>List item</td><td>Represents a domain or guideline</td><td><code>&lt;li&gt;</code> – <a href="index.html">Home</a></td></tr>
+                    <tr><th scope="row"><code>&lt;dl&gt;</code></th><td>Description list</td><td>Presents terminology and definitions</td><td><code>&lt;dl&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;dt&gt;</code></th><td>Term in a description list</td><td>Introduces a term</td><td><code>&lt;dt&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;dd&gt;</code></th><td>Description of a term</td><td>Explains a term</td><td><code>&lt;dd&gt;</code> – <a href="about.html">About Us</a></td></tr>
+                    <tr><th scope="row"><code>&lt;menu&gt;</code></th><td>Unordered list of commands or links</td><td>Lists important portal links</td><td><code>&lt;menu&gt;</code> – <a href="index.html">Home</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>F. Table Tags</h2>
+            <table>
+                <caption>F. Table Tags reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;table&gt;</code></th><td>Tabular data</td><td>Displays sample program information</td><td><code>&lt;table&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;caption&gt;</code></th><td>Table title</td><td>Names the program table</td><td><code>&lt;caption&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;thead&gt;</code></th><td>Header rows</td><td>Groups program column headings</td><td><code>&lt;thead&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;tbody&gt;</code></th><td>Main table rows</td><td>Groups program records</td><td><code>&lt;tbody&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;tfoot&gt;</code></th><td>Summary rows</td><td>Shows overall attendance</td><td><code>&lt;tfoot&gt;</code> – <a href="attendance.html">Attendance Management</a></td></tr>
+                    <tr><th scope="row"><code>&lt;tr&gt;</code></th><td>Table row</td><td>Represents a table record or header row</td><td><code>&lt;tr&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;th&gt;</code></th><td>Header cell</td><td>Labels a table column or student row</td><td><code>&lt;th scope=&quot;col&quot;&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;td&gt;</code></th><td>Data cell</td><td>Contains a domain, duration, eligibility or attendance value</td><td><code>&lt;td&gt;</code> – <a href="internship.html">Internship Programs</a></td></tr>
+                    <tr><th scope="row"><code>&lt;colgroup&gt;</code></th><td>Groups columns</td><td>Groups attendance table columns</td><td><code>&lt;colgroup&gt;</code> – <a href="attendance.html">Attendance Management</a></td></tr>
+                    <tr><th scope="row"><code>&lt;col&gt;</code></th><td>Defines a column or columns</td><td>Identifies an attendance table column</td><td><code>&lt;col&gt;</code> – <a href="attendance.html">Attendance Management</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>G. Form Tags</h2>
+            <table>
+                <caption>G. Form Tags reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;form&gt;</code></th><td>Groups form controls for submission</td><td>Collects demonstration registration details</td><td><code>&lt;form action=&quot;student-dashboard.html&quot; method=&quot;get&quot; enctype=&quot;application/x-www-form-urlencoded&quot; target=&quot;_self&quot; autocomplete=&quot;off&quot;&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;label&gt;</code></th><td>Associates text with a control</td><td>Labels a registration field</td><td><code>&lt;label for=&quot;full-name&quot;&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;input&gt;</code></th><td>Accepts input or performs a form action</td><td>Collects student information or performs submission</td><td><code>&lt;input type=&quot;text&quot; id=&quot;full-name&quot; name=&quot;student&quot; placeholder=&quot;Sample Student&quot; required minlength=&quot;2&quot; maxlength=&quot;80&quot; size=&quot;30&quot; autofocus autocapitalize=&quot;words&quot; spellcheck=&quot;false&quot; enterkeyhint=&quot;next&quot;&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;textarea&gt;</code></th><td>Multiline input</td><td>Collects an address</td><td><code>&lt;textarea id=&quot;address&quot; rows=&quot;3&quot; cols=&quot;35&quot; maxlength=&quot;250&quot;&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;select&gt;</code></th><td>Selection control</td><td>Allows branch or domain selection</td><td><code>&lt;select id=&quot;branch&quot; name=&quot;branch&quot; required&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;option&gt;</code></th><td>Selectable choice</td><td>Provides a branch or domain choice</td><td><code>&lt;option value=&quot;Sample Engineering College&quot;&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;optgroup&gt;</code></th><td>Groups related choices</td><td>Groups academic branches</td><td><code>&lt;optgroup label=&quot;Engineering&quot;&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;button&gt;</code></th><td>Activates an action</td><td>Opens registration help</td><td><code>&lt;button type=&quot;button&quot; is=&quot;portal-button&quot; popovertarget=&quot;form-info&quot;&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;fieldset&gt;</code></th><td>Groups related controls</td><td>Groups personal information controls</td><td><code>&lt;fieldset&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;legend&gt;</code></th><td>Caption for a fieldset</td><td>Names the personal information group</td><td><code>&lt;legend&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;datalist&gt;</code></th><td>Provides suggested input values</td><td>Suggests college names</td><td><code>&lt;datalist id=&quot;colleges&quot;&gt;</code> – <a href="registration.html">Student Registration</a></td></tr>
+                    <tr><th scope="row"><code>&lt;output&gt;</code></th><td>Displays a calculation or result</td><td>Shows the sample completed-task result</td><td><code>&lt;output id=&quot;completed&quot;&gt;</code> – <a href="student-dashboard.html">Student Dashboard</a></td></tr>
+                    <tr><th scope="row"><code>&lt;progress&gt;</code></th><td>Shows task completion progress</td><td>Displays completion of assigned tasks</td><td><code>&lt;progress id=&quot;task-progress&quot; value=&quot;2&quot; max=&quot;3&quot;&gt;</code> – <a href="student-dashboard.html">Student Dashboard</a></td></tr>
+                    <tr><th scope="row"><code>&lt;meter&gt;</code></th><td>Shows a scalar measurement within a range</td><td>Shows sample attendance percentage</td><td><code>&lt;meter id=&quot;attendance-meter&quot; min=&quot;0&quot; max=&quot;100&quot; value=&quot;80&quot; low=&quot;60&quot; high=&quot;75&quot; optimum=&quot;100&quot;&gt;</code> – <a href="student-dashboard.html">Student Dashboard</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>H. Multimedia</h2>
+            <table>
+                <caption>H. Multimedia reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;img&gt;</code></th><td>Displays an image</td><td>Displays a training illustration</td><td><code>&lt;img src=&quot;images/training-small.png&quot; alt=&quot;Illustration of a training session with a laptop and learning materials&quot; width=&quot;480&quot; height=&quot;270&quot; draggable=&quot;true&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;picture&gt;</code></th><td>Offers alternative image sources</td><td>Chooses a training illustration based on viewport</td><td><code>&lt;picture&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;source&gt;</code></th><td>Specifies a resource alternative</td><td>Provides a larger training picture or media resource</td><td><code>&lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;images/training.png&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;audio&gt;</code></th><td>Plays audio</td><td>Plays a training notification tone</td><td><code>&lt;audio controls preload=&quot;metadata&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;video&gt;</code></th><td>Plays video</td><td>Plays a short training presentation</td><td><code>&lt;video controls width=&quot;640&quot; height=&quot;360&quot; poster=&quot;images/training.png&quot; preload=&quot;metadata&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;track&gt;</code></th><td>Provides timed text such as subtitles</td><td>Provides English subtitles</td><td><code>&lt;track kind=&quot;subtitles&quot; src=&quot;media/training.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot; default&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;iframe&gt;</code></th><td>Embeds another document</td><td>Displays the training guidelines PDF</td><td><code>&lt;iframe src=&quot;documents/training-guidelines.pdf&quot; title=&quot;Training guidelines document&quot; width=&quot;640&quot; height=&quot;360&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;embed&gt;</code></th><td>Embeds an external resource</td><td>Displays the PDF using an embedded resource</td><td><code>&lt;embed src=&quot;documents/training-guidelines.pdf&quot; type=&quot;application/pdf&quot; width=&quot;640&quot; height=&quot;360&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;object&gt;</code></th><td>Embeds an external resource with fallback</td><td>Displays the PDF with a fallback link</td><td><code>&lt;object data=&quot;documents/training-guidelines.pdf&quot; type=&quot;application/pdf&quot; width=&quot;640&quot; height=&quot;360&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;map&gt;</code></th><td>Defines an image map</td><td>Defines video and audio image regions</td><td><code>&lt;map name=&quot;gallery-map&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;area&gt;</code></th><td>Defines a clickable image-map region</td><td>Links a map region to its media section</td><td><code>&lt;area shape=&quot;rect&quot; coords=&quot;0,0,319,200&quot; href=&quot;gallery.html#video&quot; alt=&quot;Training video&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>I. Interactive</h2>
+            <table>
+                <caption>I. Interactive reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;details&gt;</code></th><td>Expandable disclosure widget</td><td>Expands an FAQ answer</td><td><code>&lt;details&gt;</code> – <a href="faq.html">FAQ</a></td></tr>
+                    <tr><th scope="row"><code>&lt;summary&gt;</code></th><td>Label for a disclosure widget</td><td>Displays a question as the disclosure label</td><td><code>&lt;summary&gt;</code> – <a href="faq.html">FAQ</a></td></tr>
+                    <tr><th scope="row"><code>&lt;dialog&gt;</code></th><td>Dialog or interactive message</td><td>Shows the submission reminder using a native popover</td><td><code>&lt;dialog id=&quot;reminder&quot; popover aria-label=&quot;Submission reminder&quot;&gt;</code> – <a href="faq.html">FAQ</a></td></tr>
+                    <tr><th scope="row"><code>&lt;template&gt;</code></th><td>Holds a reusable or declarative shadow DOM fragment</td><td>Defines a declarative shadow DOM status fragment; no script needed</td><td><code>&lt;template shadowrootmode=&quot;open&quot;&gt;</code> – <a href="student-dashboard.html">Student Dashboard</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>J. Figure and Special</h2>
+            <table>
+                <caption>J. Figure and Special reference</caption>
+                <thead><tr><th scope="col">Tag name</th><th scope="col">Purpose</th><th scope="col">Practical application</th><th scope="col">Example / location</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;figure&gt;</code></th><td>Self-contained illustration or example</td><td>Groups an illustration with a caption</td><td><code>&lt;figure&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;figcaption&gt;</code></th><td>Caption for a figure</td><td>Describes the training illustration</td><td><code>&lt;figcaption&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;data&gt;</code></th><td>Associates text with a machine-readable value</td><td>Associates a visible student ID with a machine-readable value</td><td><code>&lt;data value=&quot;ST001&quot;&gt;</code> – <a href="student-dashboard.html">Student Dashboard</a></td></tr>
+                    <tr><th scope="row"><code>&lt;time&gt;</code></th><td>Represents a date or time</td><td>Encodes a student start date</td><td><code>&lt;time datetime=&quot;2026-12-01&quot;&gt;</code> – <a href="student-dashboard.html">Student Dashboard</a></td></tr>
+                    <tr><th scope="row"><code>&lt;svg&gt;</code></th><td>Defines scalable vector graphics</td><td>Draws the training-process diagram</td><td><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;320&quot; height=&quot;110&quot; viewBox=&quot;0 0 320 110&quot; role=&quot;img&quot; aria-label=&quot;Training process: Learn, Practice, Submit&quot;&gt;</code> – <a href="gallery.html">Internship Gallery</a></td></tr>
+                    <tr><th scope="row"><code>&lt;math&gt;</code></th><td>Represents mathematical notation</td><td>Displays the attendance equation</td><td><code>&lt;math display=&quot;block&quot;&gt;</code> – <a href="attendance.html">Attendance Management</a></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>HTML-only limitations</h2>
+            <p>The required style element and style attribute are empty because CSS is prohibited. The is attribute is demonstrated with a custom-element name, but no custom element is registered because JavaScript is prohibited. Registration and dashboard information are static demonstrations.</p>
+        </section>
+        <section>
+            <h2>Deprecated and Obsolete HTML Tags</h2>
+            <p>These tags are documented as escaped text only and are not used as functional elements.</p>
+            <table>
+                <caption>Historical purpose and modern alternatives</caption>
+                <thead><tr><th scope="col">Tag</th><th scope="col">Historical purpose</th><th scope="col">Modern alternative</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><code>&lt;acronym&gt;</code></th><td>Marked acronyms</td><td>abbr</td></tr>
+                    <tr><th scope="row"><code>&lt;applet&gt;</code></th><td>Embedded Java applets</td><td>object or a modern web application</td></tr>
+                    <tr><th scope="row"><code>&lt;basefont&gt;</code></th><td>Set default font properties</td><td>CSS (outside this assignment)</td></tr>
+                    <tr><th scope="row"><code>&lt;big&gt;</code></th><td>Increased font size</td><td>CSS (outside this assignment)</td></tr>
+                    <tr><th scope="row"><code>&lt;center&gt;</code></th><td>Centered content</td><td>CSS (outside this assignment)</td></tr>
+                    <tr><th scope="row"><code>&lt;dir&gt;</code></th><td>Directory list</td><td>ul</td></tr>
+                    <tr><th scope="row"><code>&lt;font&gt;</code></th><td>Changed font face, color or size</td><td>CSS (outside this assignment)</td></tr>
+                    <tr><th scope="row"><code>&lt;frame&gt;</code></th><td>Individual frame in a frameset</td><td>iframe where appropriate</td></tr>
+                    <tr><th scope="row"><code>&lt;frameset&gt;</code></th><td>Divided a browser window into frames</td><td>Normal document layout; iframe where appropriate</td></tr>
+                    <tr><th scope="row"><code>&lt;noframes&gt;</code></th><td>Fallback content for frames</td><td>Normal document content</td></tr>
+                    <tr><th scope="row"><code>&lt;strike&gt;</code></th><td>Struck through text</td><td>s or del, depending on meaning</td></tr>
+                    <tr><th scope="row"><code>&lt;tt&gt;</code></th><td>Teletype / monospaced text</td><td>code, kbd, samp, or CSS as appropriate</td></tr>
+                    <tr><th scope="row"><code>&lt;marquee&gt;</code></th><td>Scrolling text</td><td>Static text or CSS animation outside this assignment</td></tr>
+                    <tr><th scope="row"><code>&lt;plaintext&gt;</code></th><td>Rendered remaining content as plain text</td><td>pre with escaped markup</td></tr>
+                    <tr><th scope="row"><code>&lt;xmp&gt;</code></th><td>Displayed literal markup</td><td>pre and code with escaped markup</td></tr>
+                    <tr><th scope="row"><code>&lt;listing&gt;</code></th><td>Displayed preformatted listings</td><td>pre and code</td></tr>
+                    <tr><th scope="row"><code>&lt;keygen&gt;</code></th><td>Generated a cryptographic key pair in a form</td><td>Modern Web Crypto API outside this assignment</td></tr>
+                    <tr><th scope="row"><code>&lt;menuitem&gt;</code></th><td>Represented a menu command</td><td>button or a link</td></tr>
+                    <tr><th scope="row"><code>&lt;noembed&gt;</code></th><td>Fallback for embed</td><td>object fallback or a direct resource link</td></tr>
+                    <tr><th scope="row"><code>&lt;param&gt;</code></th><td>Passed parameters to object resources</td><td>Resource-specific URL or configuration where applicable</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p><small>HTML5 practical assignment – illustrative student and internship data.</small></p>
+        <address>DevTech IT Solution: <a href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a></address>
+    </footer>
+</body>
+</html>

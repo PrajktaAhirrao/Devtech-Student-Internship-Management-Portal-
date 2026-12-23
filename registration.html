@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Student Registration – Student and Internship Management Portal">
+    <title>Student Registration | Student &amp; Internship Management Portal</title>
+    <link rel="icon" href="images/portal.png" type="image/png">
+</head>
+<body>
+    <header>
+        <p>DevTech IT Solution | Student &amp; Internship Management Portal</p>
+        <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="internship.html">Internship Programs</a>
+        <a href="registration.html">Student Registration</a>
+        <a href="student-dashboard.html">Student Dashboard</a>
+        <a href="attendance.html">Attendance Management</a>
+        <a href="gallery.html">Internship Gallery</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="html-reference.html">HTML Tags Documentation</a>
+        </nav>
+    </header>
+    <hr>
+    <main id="main">
+        <h1>Student Registration</h1>
+        <p>Practice form only. Use fictional details. No record is stored; submitting opens the sample dashboard. Sensitive fields are intentionally not submitted.</p>
+        <form action="student-dashboard.html" method="get" enctype="application/x-www-form-urlencoded" target="_self" autocomplete="off">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <p><label for="full-name">Full name</label><br>
+                    <input type="text" id="full-name" name="student" placeholder="Sample Student" required minlength="2" maxlength="80" size="30" autofocus autocapitalize="words" spellcheck="false" enterkeyhint="next"></p>
+                <p><label for="password">Practice password</label><br>
+                    <input type="password" id="password" minlength="8" required autocomplete="new-password"></p>
+                <p><label for="email">Email</label><br>
+                    <input type="email" id="email" required autocomplete="off"></p>
+                <p><label for="phone">Phone number</label><br>
+                    <input type="tel" id="phone" inputmode="numeric" pattern="[0-9]{10}" placeholder="10 digits" required></p>
+                <p><label for="birthday">Date of birth</label><br><input type="date" id="birthday" required></p>
+                <p>Preferred mode:
+                    <label><input type="radio" name="mode" value="online" checked> Online</label>
+                    <label><input type="radio" name="mode" value="offline"> Offline</label></p>
+                <p><label for="address">Address</label><br><textarea id="address" rows="3" cols="35" maxlength="250"></textarea></p>
+            </fieldset>
+            <fieldset>
+                <legend>Academic Information</legend>
+                <p><label for="college">College</label><br><input type="text" id="college" list="colleges" required>
+                    <datalist id="colleges"><option value="Sample Engineering College"></option><option value="Sample University"></option></datalist></p>
+                <p><label for="year">Academic year</label><br><input type="number" id="year" min="1" max="5" step="1" required></p>
+                <p><label for="branch">Branch</label><br>
+                    <select id="branch" name="branch" required>
+                        <option value="">Select a branch</option>
+                        <optgroup label="Engineering">
+                            <option value="aids">Artificial Intelligence and Data Science</option>
+                            <option value="cs">Computer Science</option>
+                            <option value="it">Information Technology</option>
+                        </optgroup>
+                        <optgroup label="Other"><option value="other">Other</option></optgroup>
+                    </select></p>
+                <p><label for="portfolio">Portfolio URL</label><br><input type="url" id="portfolio" placeholder="https://example.com"></p>
+                <p><label for="resume">Academic documents / resume</label><br><input type="file" id="resume" accept=".pdf,.doc,.docx" multiple></p>
+            </fieldset>
+            <fieldset>
+                <legend>Internship Information</legend>
+                <search>
+                    <label for="domain-search">Find a preferred domain (type or choose)</label><br>
+                    <input type="search" id="domain-search" list="domains" placeholder="Search domains">
+                    <datalist id="domains"><option value="Full Stack Development"></option><option value="Web Development"></option><option value="Data Science"></option></datalist>
+                </search>
+                <p><label for="domain">Selected domain</label><br>
+                    <select id="domain" name="domain" required>
+                        <option value="">Select domain</option><option>Full Stack Development</option><option>Web Development</option><option>Data Science</option>
+                    </select></p>
+                <p><label for="preferred-time">Preferred session time</label><br><input type="time" id="preferred-time"></p>
+                <p><label for="orientation">Orientation preference</label><br><input type="datetime-local" id="orientation"></p>
+                <p><label for="start-month">Preferred starting month</label><br><input type="month" id="start-month"></p>
+                <p><label for="start-week">Preferred starting week</label><br><input type="week" id="start-week"></p>
+                <p><label for="confidence">Self-assessed skill level (0–10)</label><br><input type="range" id="confidence" name="skill" min="0" max="10" step="1" value="5"></p>
+                <p><label for="color">Preferred identification color</label><br><input type="color" id="color" value="#000000"></p>
+                <p><label for="fee">Demonstration application fee</label><br><input type="text" id="fee" value="Not applicable" readonly></p>
+                <p><label for="approval">Trainer approval</label><br><input type="text" id="approval" value="Pending" disabled></p>
+                <p><label><input type="checkbox" name="guidelines" value="accepted" required> I have read the internship guidelines.</label></p>
+                <input type="hidden" name="form" value="registration-demo">
+            </fieldset>
+            <p><input type="submit" value="Register (demo)">
+                <input type="reset" value="Reset">
+                <input type="button" value="Form information" popovertarget="form-info">
+                <input type="image" src="images/submit.png" alt="Submit registration demonstration" width="160" height="42">
+                <button type="button" is="portal-button" popovertarget="form-info">Help</button></p>
+            <p id="form-info" popover>Complete the required fields. This HTML-only demonstration opens a sample dashboard without storing registration data.</p>
+        </form>
+    </main>
+    <hr>
+    <footer>
+        <p><small>HTML5 practical assignment – illustrative student and internship data.</small></p>
+        <address>DevTech IT Solution: <a href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a></address>
+    </footer>
+</body>
+</html>

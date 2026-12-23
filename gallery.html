@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Internship Gallery – Student and Internship Management Portal">
+    <title>Internship Gallery | Student &amp; Internship Management Portal</title>
+    <link rel="icon" href="images/portal.png" type="image/png">
+</head>
+<body>
+    <header>
+        <p>DevTech IT Solution | Student &amp; Internship Management Portal</p>
+        <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="internship.html">Internship Programs</a>
+        <a href="registration.html">Student Registration</a>
+        <a href="student-dashboard.html">Student Dashboard</a>
+        <a href="attendance.html">Attendance Management</a>
+        <a href="gallery.html">Internship Gallery</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="html-reference.html">HTML Tags Documentation</a>
+        </nav>
+    </header>
+    <hr>
+    <main id="main">
+        <h1>Internship Gallery</h1>
+        <section>
+            <h2>Images</h2>
+            <figure>
+                <svg xmlns="http://www.w3.org/2000/svg" width="320" height="110" viewBox="0 0 320 110" role="img" aria-label="Training process: Learn, Practice, Submit">
+                    <rect x="1" y="25" width="88" height="50" fill="white" stroke="black"/>
+                    <rect x="116" y="25" width="88" height="50" fill="white" stroke="black"/>
+                    <rect x="231" y="25" width="88" height="50" fill="white" stroke="black"/>
+                    <path d="M89 50 H115 L108 45 M115 50 L108 55 M204 50 H230 L223 45 M230 50 L223 55" fill="none" stroke="black"/>
+                    <text x="45" y="55" text-anchor="middle">Learn</text>
+                    <text x="160" y="55" text-anchor="middle">Practice</text>
+                    <text x="275" y="55" text-anchor="middle">Submit</text>
+                </svg>
+                <figcaption>Original vector illustration of the training process.</figcaption>
+            </figure>
+            <figure>
+                <picture>
+                    <source media="(min-width: 700px)" srcset="images/training.png">
+                    <img src="images/training-small.png" alt="Illustration of a training session with a laptop and learning materials" width="480" height="270" draggable="true">
+                </picture>
+                <figcaption>Illustration: internship training session.</figcaption>
+            </figure>
+            <figure>
+                <img src="images/gallery-map.png" alt="Choose video on the left or audio on the right" width="640" height="200" usemap="#gallery-map">
+                <map name="gallery-map">
+                    <area shape="rect" coords="0,0,319,200" href="gallery.html#video" alt="Training video">
+                    <area shape="rect" coords="320,0,640,200" href="gallery.html#audio" alt="Training audio">
+                </map>
+                <figcaption>Image map: select a region to reach the corresponding media.</figcaption>
+            </figure>
+        </section>
+        <section id="video">
+            <h2>Training Video</h2>
+            <video controls width="640" height="360" poster="images/training.png" preload="metadata">
+                <source src="media/training.mp4" type="video/mp4">
+                <track kind="subtitles" src="media/training.vtt" srclang="en" label="English" default>
+                <p><a href="media/training.mp4">Open training video</a>.</p>
+            </video>
+        </section>
+        <section id="audio">
+            <h2>Training Audio</h2>
+            <audio controls preload="metadata">
+                <source src="media/training.wav" type="audio/wav">
+                <p><a href="media/training.wav">Open training audio</a>.</p>
+            </audio>
+            <p>Sample training session notification tone.</p>
+        </section>
+        <section>
+            <h2>Embedded Training Document</h2>
+            <p><a href="documents/training-guidelines.pdf">Open the sample training guidelines PDF directly</a> if your browser does not display PDF embeds.</p>
+            <h3>Iframe</h3>
+            <iframe src="documents/training-guidelines.pdf" title="Training guidelines document" width="640" height="360"></iframe>
+            <h3>Embed</h3>
+            <embed src="documents/training-guidelines.pdf" type="application/pdf" width="640" height="360">
+            <h3>Object</h3>
+            <object data="documents/training-guidelines.pdf" type="application/pdf" width="640" height="360">
+                <a href="documents/training-guidelines.pdf">View the training guidelines PDF</a>
+            </object>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p><small>HTML5 practical assignment – illustrative student and internship data.</small></p>
+        <address>DevTech IT Solution: <a href="mailto:hr@devtechitsolution.in">hr@devtechitsolution.in</a></address>
+    </footer>
+</body>
+</html>
